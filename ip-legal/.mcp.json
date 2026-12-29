@@ -18,6 +18,12 @@
       "title": "Descrybe",
       "description": "Primary law research — search cases by concept or wording, find cases from citations, extract authorities, check treatment, verify quoted language."
     },
+    "Patsnap": {
+      "type": "http",
+      "url": "https://connect.patsnap.com/2b0355/logic-mcp",
+      "title": "Patsnap",
+      "description": "Patent and scientific literature search across 174 jurisdictions — prior art, novelty, FTO screening, claim charts, legal status and assignee resolution."
+    },
     "Slack": {
       "type": "http",
       "url": "https://mcp.slack.com/mcp",
